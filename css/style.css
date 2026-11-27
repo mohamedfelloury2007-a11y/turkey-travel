@@ -176,3 +176,35 @@ footer {
     }
 }
 
+.destination-card h4 {
+    color: #d6b36a;
+    margin: 10px 15px;
+}
+
+.destination-card p {
+    color: #e0e6ed;
+    line-height: 1.8;
+    padding: 0 15px;
+}
+
+.destination-card ul {
+    text-align: right;
+    padding: 10px 35px 20px;
+    color: #dce3ec;
+    line-height: 2;
+}
+
+.destination-card a {
+    display: inline-block;
+    margin: 10px 15px 20px;
+    padding: 10px 22px;
+    background: #d6b36a;
+    color: #101c2c;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.destination-card a:hover {
+    background: #f0d18a;
+}
